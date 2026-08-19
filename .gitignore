@@ -1,0 +1,88 @@
+.venv
+.venv/
+
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+
+# Byte-compiled / optimized / DLL files
+*.py[cod]
+.env
+*.env
+
+
+.idea/# PyCharm
+.idea/
+# VS Code
+.vscode/
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+# Jupyter Notebook
+*.ipynb
+# Pytest cache
+.cache/
+# Coverage reports
+.coverage
+.coverage.*
+# MyPy cache
+.mypy_cache/
+# Pytest cache
+.pytest_cache/
+
+# Distribution / packaging
+.Python 
+build/
+dist/
+eggs/
+# Installer logs
+pip-log.txt
+
+# PyInstaller
+#  Usually contains a lot of files in addition to the executable itself 
+#  but these are the ones that matter most.
+*.spec
+# PyInstaller cache
+__pyinstaller/
+# PyInstaller log
+pyinstaller.log
+# Cython debug symbols
+cython_debug/
+# PyCharm project files
+.idea/
+# VS Code project files
+.vscode/
+# Local virtual environment
+.venv/
+# Local virtual environment
+venv/
+# Local virtual environment
+ENV/
+# Local virtual environment
+env/
+# Local virtual environment
+env.bak/    
+# Local virtual environment
+venv.bak/
+# Local virtual environment
+venv3/
+# Local virtual environment
+venv3.bak/
+# Local virtual environment
+venv3.10/
+# Local virtual environment
+venv3.10.bak/
+# Local virtual environment
+venv3.11/
+# Local virtual environment
+venv3.11.bak/
+# Local virtual environment
+venv3.12/
+# Local virtual environment
+venv3.12.bak/
+# Local virtual environment
+venv3.13/
+# Local virtual environment
+venv3.13.bak/
+
+# Local virtual environment
+venv3.14/

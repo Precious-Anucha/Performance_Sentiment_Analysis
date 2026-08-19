@@ -1,0 +1,42 @@
+# Git and local metadata
+.git
+.gitignore
+
+# Virtual environments
+.venv
+venv
+env
+
+# Python caches and artifacts
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Test and development files
+tests/
+coverage.xml
+htmlcov/
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Logs and temp files
+*.log
+logs/
+tmp/
+temp/
+.cache/
+
+# IDE/editor files
+.vscode/
+.idea/
+*.swp
+*.swo

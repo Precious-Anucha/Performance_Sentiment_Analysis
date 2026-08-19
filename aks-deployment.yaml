@@ -1,0 +1,51 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: performance-sentiment
+  labels:
+    app: performance-sentiment
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: performance-sentiment
+  template:
+    metadata:
+      labels:
+        app: performance-sentiment
+    spec:
+      containers:
+        - name: performance-sentiment
+          image: AIPerformanceRegistry.azurecr.io/performance-sentiment:v1
+          ports:
+            - containerPort: 9091
+          env:
+            - name: PORT
+              value: "9091"
+          readinessProbe:
+            httpGet:
+              path: /health
+              port: 9091
+            initialDelaySeconds: 10
+            periodSeconds: 10
+            failureThreshold: 3
+          livenessProbe:
+            httpGet:
+              path: /health
+              port: 9091
+            initialDelaySeconds: 30
+            periodSeconds: 20
+            failureThreshold: 3
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: performance-sentiment
+spec:
+  type: LoadBalancer
+  selector:
+    app: performance-sentiment
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 9091
